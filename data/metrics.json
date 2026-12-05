@@ -1,13 +1,14 @@
 {
  "kpis": {
-  "rides": 149,
-  "distance_km": 10052.9,
-  "elev_m": 84309,
-  "moving_seconds": 1138572,
-  "kudos": 5861,
+  "rides": 150,
+  "distance_km": 10088.2,
+  "elev_m": 84356,
+  "moving_seconds": 1142356,
+  "kudos": 5867,
   "longest_km": 175.0
  },
  "calendar": {
+  "2026-12-05": 35.3,
   "2026-11-28": 86.2,
   "2026-11-22": 51.0,
   "2026-11-21": 100.2,
@@ -2811,7 +2812,7 @@
   ]
  },
  "season": {
-  "days": 118,
+  "days": 117,
   "weeks": 16,
   "started": false,
   "season_start": "2027-04-01"
