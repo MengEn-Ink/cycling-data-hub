@@ -1,5 +1,22 @@
 [
  {
+  "id": "21246416192",
+  "name": "MyWhoosh - Al Wathba-L",
+  "date": "2026-12-06",
+  "sport_type": "VirtualRide",
+  "distance_km": 42.5,
+  "elev_m": 83,
+  "moving_seconds": 4818,
+  "avg_speed_kmh": 31.7,
+  "kudos": 18,
+  "comments": 0,
+  "athletes": 1,
+  "pr_count": 0,
+  "achievements": 0,
+  "photo_count": 2,
+  "polyline": "u{|qCcbllI}EwA{D}A}DiBsMyG}E_Ca\\}MyK}EyFuBwFaBgUmGaO{DaPwEwPiEsPuD{TcEmIgB{ASm@DYPUZUt@Y~AgCtRiEpZgBdM_B|JqJns@cGvd@wDrZw@fIK|AA|ALfAP^VZfAx@dBh@|Ez@xFv@vRtBxXfDxdAfMzEh@|@F~AG|@Y`Aw@j@s@`@y@f@wAV{Af@qHZqCPw@Pc@JK`@MhA@zN~AlEZhT~@rNr@ta@lCfCFtAIfAOtBg@lCgAtBwAjAkAh@o@nA}Bb@iAh@_B^gBPsALwADkBCuAKqAQmA]{A}@gCm@mA}@uAm@u@cBaBcAs@aAg@u@[uA_@sDi@eBe@qAk@_Aq@eBmBcAaBeAoC]sAQeAMuAC{ADwARiBd@uBjCqHnA{CjAwBrAwAjCyB|@}@T[\\}@n@ElCG~G?nRx@nBJ|D^xCf@lEbAlAj@nB|AxBzApKtGzB~AlFzE|KzK~ApAdBhAbAf@~Bz@jOlEbCj@zC`@bDJbBGhBQz@Mj@Qf@Wn@g@z@gAfA}BbEwLhAmFJaA?_@Q_Ag@o@YOi@OwBScQ}ByJaAgESwGFuBG_Gg@oH{@im@sI}Ds@gU_FiEu@sFs@aBYaB_@gEuAkCgAgEoBoPoIaF{BuVcKoMyFgG{BaSsF{IeCiNsDgOmEqMiDeKaCoIgBiVqEmGsAw@Ik@?YL]b@Y~@WzA_G`c@iEhZqAfIcD|U}Lf_AqEr^w@tIErABrAV|@j@n@`Al@hA^xE|@nGz@nUfC`aB|RzBPh@Ax@I`Aa@bA}@~@aBf@_BNy@f@kHZ}CVgANa@HK`@Mr@?fAHfLpAdDXfd@rBvNz@`TxAbDDnBQzDeAdAc@bAm@pBaB`BuBx@}Ad@oAz@aDTqANgBF}BCoAKoAOkA]yAc@uAq@}Ay@wAi@u@kBqBcBoAs@_@qAg@w@S_Em@wA]sAk@kAy@wA_BeAaBy@iBe@aBWsAWmCBmCV}BZsAZ_AjDkJnAiCh@w@n@q@|CiC|@{@\\k@To@tDMfH?dSz@dCN|Db@jFbApA^hAh@hE`DhCbBlIbFpA`A`GlFdJfJxAnAvB|AbBz@vAj@nNbEhD|@vDh@fDJtBIlBSzAe@d@Uj@g@bAuAd@eAvCiInA_Ej@qCPiAFo@Eo@Yw@i@g@aAUiBQaNiB"
+ },
+ {
   "id": "21237873110",
   "name": "MyWhoosh - Hudayriyat Octopus Loop",
   "date": "2026-12-05",
@@ -8,7 +25,7 @@
   "elev_m": 47,
   "moving_seconds": 3784,
   "avg_speed_kmh": 33.5,
-  "kudos": 6,
+  "kudos": 19,
   "comments": 0,
   "athletes": 1,
   "pr_count": 1,
