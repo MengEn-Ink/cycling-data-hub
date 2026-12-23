@@ -2814,7 +2814,7 @@
   ]
  },
  "season": {
-  "days": 100,
+  "days": 99,
   "weeks": 14,
   "started": false,
   "season_start": "2027-04-01"
