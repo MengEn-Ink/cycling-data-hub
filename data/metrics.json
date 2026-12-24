@@ -4,7 +4,7 @@
   "distance_km": 10130.7,
   "elev_m": 84439,
   "moving_seconds": 1147208,
-  "kudos": 5914,
+  "kudos": 5915,
   "longest_km": 175.0
  },
  "calendar": {
@@ -2814,7 +2814,7 @@
   ]
  },
  "season": {
-  "days": 99,
+  "days": 98,
   "weeks": 14,
   "started": false,
   "season_start": "2027-04-01"
